@@ -1,0 +1,7 @@
+{
+  "port": 8080,
+  "max_requests": 1000,
+  "redirect": "",
+  "redirect_tls_port": 8081,
+  "license_server_url": ""
+}

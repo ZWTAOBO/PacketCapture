@@ -1,0 +1,138 @@
+PacketCapture 许可协议
+========================
+
+版权所有 © 2026 TAOBO
+
+## 1. 授权范围
+
+本软件源代码以"源代码可用"（Source Available）形式发布，在使用本软件前，
+请仔细阅读以下条款。
+
+### 1.1 允许的行为
+
+- **个人非商业使用**：个人学习、研究、非商业性质的开发和调试可以免费使用本软件。
+- **修改**：您可以出于个人非商业目的修改源代码。
+- **分发**：禁止分发本软件的源代码或编译后的二进制文件。
+
+### 1.2 需要商业许可的行为
+
+以下行为需要获得 TAOBO 的书面商业许可：
+
+- 将本软件用于任何商业目的，包括但不限于：企业内部使用、商业产品集成、商业服务提供
+- 以任何形式向第三方收费提供本软件的功能或服务
+- 在商业环境中部署本软件作为团队或组织的开发工具
+- 对本软件进行二次封装或修改后用于商业用途
+
+### 1.3 禁止的行为
+
+- 未经授权重新分发本软件（源代码或二进制形式）
+- 移除或修改本软件的版权声明、授权信息
+- 声称本软件为您的原创作品
+
+## 2. 免责声明
+
+本软件按「现状」提供，作者不作任何明示或暗示的保证，包括但不限于
+适销性、特定用途适用性和非侵权性的保证。在任何情况下，作者均不对
+因使用本软件而产生的任何索赔、损害或其他责任负责。
+
+## 3. 第三方组件声明
+
+本软件使用了以下第三方开源组件，分别遵循各自的许可证条款。
+
+---
+
+### WinDivert（LGPLv2.1）
+
+- 项目：https://github.com/basil00/Divert
+- 许可证：GNU Lesser General Public License v2.1
+- 使用方式：动态链接库（WinDivert64.dll / WinDivert64.sys），作为独立文件分发
+- 用户权利：您可以根据 LGPLv2.1 的条款替换或修改 WinDivert 组件
+- WinDivert 的源代码可在 https://github.com/basil00/Divert 获取
+
+---
+
+### goproxy（MIT）
+
+Copyright (c) 2015 Elazar Leibovich
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+### google/uuid（BSD-3-Clause）
+
+Copyright (c) 2009 Google Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+### Vue.js（MIT）
+
+Copyright (c) 2013-present, Yuxi (Evan) You
+
+MIT 许可证 - 完整文本请参阅 https://github.com/vuejs/core/blob/main/LICENSE
+
+### Vue Router（MIT）
+
+Copyright (c) 2013-present, Yuxi (Evan) You
+
+MIT 许可证 - 完整文本请参阅 https://github.com/vuejs/router/blob/main/LICENSE
+
+### Go 标准库（BSD-3-Clause）
+
+Copyright (c) 2009 The Go Authors. All rights reserved.
+
+BSD-3-Clause 许可证 - 完整文本请参阅 https://golang.org/LICENSE
+
+---
+
+## 4. 商业许可
+
+如需商业使用本软件，请联系作者获取授权：
+
+- 作者主页：https://zwtaobo.pages.dev
+
+---
+
+本许可协议的最终解释权归 TAOBO 所有。
